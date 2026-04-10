@@ -1,0 +1,42 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+**/venv/
+**/env/
+
+# Environment Variables (sensitive!)
+.env
+**/.env
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+.pytest_cache/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Agent/system directories
+.agent/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
